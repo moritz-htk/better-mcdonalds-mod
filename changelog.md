@@ -1,4 +1,3 @@
 <h2>Changes</h2>
 
-- Bump version
-- Add missing tag translations
+- Update to Minecraft 26.4
