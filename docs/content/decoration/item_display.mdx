@@ -1,0 +1,80 @@
+---
+id: better_mcdonalds_mod:item_display
+type: item
+history:
+  - version: 5.1.0
+    changes:
+      - Item Display has been added
+---
+
+# Item Display
+
+An **item display** is a decorative [entity](https://minecraft.wiki/w/Entity)
+that attaches to a [block](https://minecraft.wiki/w/Block) and holds a single [item](https://minecraft.wiki/w/Item).
+It works like an [item frame](https://minecraft.wiki/w/Item_Frame) and shows its contents at a larger size.
+
+## Obtaining
+
+### Breaking
+
+In [Survival](https://minecraft.wiki/w/Survival) mode,
+punching an empty item display breaks it and drops the display as an item. If the display is occupied,
+the first punch drops the displayed item and leaves the screen attached.
+Removing the supporting block drops the display and its contents.
+
+### Crafting
+
+<ProjectRecipe id="better_mcdonalds_mod:item_display" />
+
+## Usage
+
+### Placement
+
+Use an item display on the side, top, or underside of a [solid block](https://minecraft.wiki/w/Collidable_block)
+to mount it on a wall, floor, or ceiling. The screen covers one block face.
+Sneak while placing it on a block that opens an interface, such as a [chest](https://minecraft.wiki/w/Chest).
+
+### Displaying items
+
+Right-click an empty display with an item or block in hand to place one from the
+stack. [Maps](https://minecraft.wiki/w/Map) are excluded. If the displayed item has a custom name,
+the name appears when you point at the screen.
+
+Right-click an occupied display to rotate the item 45° clockwise.
+The display keeps its rotation when you remove the item and uses it for the next one.
+
+### Redstone
+
+A [redstone comparator](https://minecraft.wiki/w/Redstone_Comparator)
+can read a wall-mounted display through its supporting block, such as [stone](https://minecraft.wiki/w/Stone).
+An empty display gives a signal strength of 0. With an item inside, the signal ranges from 1 to 8.
+Each rotation increases the signal by one, wrapping from 8 back to 1.
+
+## Data values
+
+### ID
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>[Identifier](https://minecraft.wiki/w/Identifier)</th>
+            <th>Form</th>
+            <th>Translation key</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Item Display</td>
+            <td>`better_mcdonalds_mod:item_display`</td>
+            <td>Item</td>
+            <td>`item.better_mcdonalds_mod.item_display`</td>
+        </tr>
+        <tr>
+            <td>Item Display</td>
+            <td>`better_mcdonalds_mod:item_display`</td>
+            <td>Entity</td>
+            <td>`entity.better_mcdonalds_mod.item_display`</td>
+        </tr>
+    </tbody>
+</table>

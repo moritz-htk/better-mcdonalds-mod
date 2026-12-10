@@ -1,12 +1,12 @@
 {
   "advancement.better_mcdonalds_mod.consume_everything.description": "Verzehre alle essbaren Gegenstände",
   "advancement.better_mcdonalds_mod.consume_everything.title": "Alles meins!",
+  "advancement.better_mcdonalds_mod.craft_beef_patty.description": "Stelle ein Rohes Rinderpatty her",
+  "advancement.better_mcdonalds_mod.craft_beef_patty.title": "Schneide es in zwei Hälften!",
   "advancement.better_mcdonalds_mod.craft_burger.description": "Stelle einen Hamburger her",
   "advancement.better_mcdonalds_mod.craft_burger.title": "Dein erster Burger",
   "advancement.better_mcdonalds_mod.craft_drink.description": "Stelle eine Coca-Cola her",
   "advancement.better_mcdonalds_mod.craft_drink.title": "Dein erstes Getränk",
-  "advancement.better_mcdonalds_mod.craft_beef_patty.description": "Stelle ein Rohes Rinderpatty her",
-  "advancement.better_mcdonalds_mod.craft_beef_patty.title": "Schneide es in zwei Hälften!",
   "advancement.better_mcdonalds_mod.craft_snack_salad.description": "Stelle einen Snack Salad her",
   "advancement.better_mcdonalds_mod.craft_snack_salad.title": "Iss etwas (fast) gesundes!",
   "advancement.better_mcdonalds_mod.get_salt.description": "Besorge Salz aus Flüssen",
@@ -19,6 +19,7 @@
   "block.better_mcdonalds_mod.lettuce_crop": "Kopfsalatpflanze",
   "block.better_mcdonalds_mod.salt_block": "Salzblock",
   "block.better_mcdonalds_mod.tomato_crop": "Tomatenpflanze",
+  "entity.better_mcdonalds_mod.item_display": "Bildschirm",
   "item.better_mcdonalds_mod.beef_patty": "Rohes Rinderpatty",
   "item.better_mcdonalds_mod.big_mac": "Big Mac",
   "item.better_mcdonalds_mod.cheese": "Käse",
@@ -33,6 +34,7 @@
   "item.better_mcdonalds_mod.fries": "Pommes",
   "item.better_mcdonalds_mod.hamburger": "Hamburger",
   "item.better_mcdonalds_mod.happy_meal": "Happy Meal",
+  "item.better_mcdonalds_mod.item_display": "Bildschirm",
   "item.better_mcdonalds_mod.ketchup": "Ketchup",
   "item.better_mcdonalds_mod.lettuce": "Kopfsalat",
   "item.better_mcdonalds_mod.lettuce_seeds": "Kopfsalatsamen",
@@ -51,5 +53,8 @@
   "item.better_mcdonalds_mod.sweet_sour_sauce": "Süßsauer Sauce",
   "item.better_mcdonalds_mod.tomato": "Tomate",
   "item.better_mcdonalds_mod.tomato_seeds": "Tomatensamen",
-  "item.better_mcdonalds_mod.tortilla": "Tortilla"
+  "item.better_mcdonalds_mod.tortilla": "Tortilla",
+  "tag.item.better_mcdonalds_mod.burger": "Burger",
+  "tag.item.better_mcdonalds_mod.drinks": "Getränke",
+  "tag.item.better_mcdonalds_mod.side_dishes": "Beilagen"
 }

@@ -1,34 +1,16 @@
 plugins {
     id 'multiloader-loader'
     id 'com.hypherionmc.modutils.modpublisher'
-    id 'org.moddedmc.wiki.toolkit'
 }
 
 loom {
     convertAw2At(tasks.named('jar'), ["${project.mod_id}.classtweaker"])
-
-    runs {
-        exportClient {
-            client()
-            systemProperties.put('wiki_exporter.enabled', 'true')
-        }
-
-        exportServer {
-            server()
-            programArguments.addAll('nogui')
-            systemProperties.put('wiki_exporter.enabled', 'true')
-        }
-    }
 }
 
 repositories {
     maven {
         name = 'NeoForge'
         url = 'https://maven.neoforged.net/releases/'
-    }
-    maven {
-        name = 'Sinytra'
-        url = 'https://maven.sinytra.org'
     }
 }
 
@@ -38,7 +20,6 @@ dependencies {
     implementation("net.blay09.mods:balm-neoforge:${project.balm_version}") {
         changing = project.balm_version.contains('SNAPSHOT')
     }
-//    runtimeOnly "org.sinytra:wiki-exporter-neoforge:${project.wiki_exporter_version}"
 }
 
 publisher {
@@ -66,12 +47,4 @@ publisher {
 
     setCurseID('546816')
     setModrinthID('kdnePgr1')
-}
-
-wiki {
-    docs {
-        'better-mcdonalds-mod' {
-            root = rootProject.file('docs')
-        }
-    }
 }

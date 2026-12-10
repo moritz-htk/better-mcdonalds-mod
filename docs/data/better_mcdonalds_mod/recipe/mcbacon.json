@@ -1,6 +1,5 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "category": "misc",
   "ingredients": [
     "minecraft:bread",
     "better_mcdonalds_mod:cooked_beef_patty",
@@ -8,7 +7,6 @@
     "#c:foods/cooked_bacon"
   ],
   "result": {
-    "count": 1,
     "id": "better_mcdonalds_mod:mcbacon"
   }
 }

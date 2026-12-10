@@ -1,6 +1,7 @@
 plugins {
     id 'multiloader-loader'
     id 'com.hypherionmc.modutils.modpublisher'
+    id 'org.moddedmc.wiki.toolkit' version '0.6.+'
 }
 
 fabricApi {
@@ -11,6 +12,22 @@ fabricApi {
     }
 }
 
+loom {
+    runs {
+        exportClient {
+            client()
+            systemProperties.put('wiki_exporter.enabled', 'true')
+        }
+    }
+}
+
+repositories {
+    maven {
+        name = 'Sinytra'
+        url = 'https://maven.sinytra.org'
+    }
+}
+
 dependencies {
     implementation "net.fabricmc:fabric-loader:${project.fabric_loader_version}"
     implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
@@ -18,6 +35,7 @@ dependencies {
     implementation("net.blay09.mods:balm-fabric:${project.balm_version}") {
         changing = project.balm_version.contains('SNAPSHOT')
     }
+    runtimeOnly "org.sinytra:wiki-exporter-fabric:${project.wiki_exporter_version}"
 }
 
 publisher {
@@ -45,4 +63,15 @@ publisher {
 
     setCurseID('546816')
     setModrinthID('kdnePgr1')
+}
+
+wiki {
+    docs {
+        'better-mcdonalds-mod' {
+            root = rootProject.file('docs')
+        }
+    }
+    exporter {
+        autoConfigure = false
+    }
 }
