@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "net.kyronis.better_mcdonalds_mod.common.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "client.ItemFrameRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

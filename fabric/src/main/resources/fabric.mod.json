@@ -26,10 +26,16 @@
     "main": [
       "net.kyronis.better_mcdonalds_mod.fabric.BMMFabric"
     ],
+    "client": [
+      "net.kyronis.better_mcdonalds_mod.fabric.client.BMMFabricClient"
+    ],
     "fabric-datagen": [
       "net.kyronis.better_mcdonalds_mod.datagen.BMMDataGenerators"
     ]
   },
+  "mixins": [
+    "${mod_id}.mixins.json"
+  ],
   "accessWidener": "${mod_id}.classtweaker",
   "depends": {
     "java": ">=${java_version}",

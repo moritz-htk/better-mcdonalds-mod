@@ -23,6 +23,7 @@ dependencies {
     implementation("net.blay09.mods:balm-common:${project.balm_version}") {
         changing = project.balm_version.contains('SNAPSHOT')
     }
+    compileOnly 'net.fabricmc:sponge-mixin:0.17.5+mixin.0.8.7'
 }
 
 artifacts {

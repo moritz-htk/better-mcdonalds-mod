@@ -9,6 +9,7 @@ public class BetterMcDonaldsMod {
 
     public static void initialize(BalmRegistrars registrars) {
         registrars.blocks(BMMBlocks::initialize);
+        registrars.entityTypes(BMMEntityTypes::initialize);
         registrars.items(BMMItems::initialize);
         registrars.creativeModeTabs(BMMCreativeTabs::initialize);
         BMMLootTables.initialize(Balm.lootModifiers());

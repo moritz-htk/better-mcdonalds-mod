@@ -3,6 +3,7 @@ package net.kyronis.better_mcdonalds_mod.datagen.provider;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricLanguageProvider;
 import net.kyronis.better_mcdonalds_mod.common.registry.BMMBlocks;
+import net.kyronis.better_mcdonalds_mod.common.registry.BMMEntityTypes;
 import net.kyronis.better_mcdonalds_mod.common.registry.BMMItems;
 import net.kyronis.better_mcdonalds_mod.common.tags.BMMTags;
 import net.minecraft.core.HolderLookup;
@@ -22,6 +23,7 @@ public class BMMLanguageProvider extends FabricLanguageProvider {
         translationBuilder.add(BMMBlocks.LETTUCE_CROP.asBlock(), "Lettuce Crop");
 
         // Items
+        translationBuilder.add(BMMItems.ITEM_DISPLAY.asItem(), "Item Display");
         translationBuilder.add(BMMItems.TOMATO.asItem(), "Tomato");
         translationBuilder.add(BMMItems.TOMATO_SEEDS.asItem(), "Tomato Seeds");
         translationBuilder.add(BMMItems.LETTUCE.asItem(), "Lettuce");
@@ -55,6 +57,9 @@ public class BMMLanguageProvider extends FabricLanguageProvider {
         translationBuilder.add(BMMItems.LIPTON_ICE_TEA_PEACH.asItem(), "Lipton Ice Tea Peach");
         translationBuilder.add(BMMItems.MCFLURRY.asItem(), "McFlurry");
         translationBuilder.add(BMMItems.MCFLURRY_CHOCOLATE.asItem(), "McFlurry Chocolate");
+
+        // Entities
+        translationBuilder.add(BMMEntityTypes.ITEM_DISPLAY.value(), "Item Display");
 
         // Advancements
         translationBuilder.add("advancement.better_mcdonalds_mod.root.description", "The beginning!");

@@ -2,6 +2,7 @@ package net.kyronis.better_mcdonalds_mod.common.registry;
 
 import net.blay09.mods.balm.world.item.BalmItemRegistrar;
 import net.blay09.mods.balm.world.item.DeferredItem;
+import net.kyronis.better_mcdonalds_mod.common.item.BMMItemDisplayItem;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
@@ -15,6 +16,8 @@ import java.util.function.Function;
 
 public class BMMItems {
     public static DeferredItem SALT_BLOCK;
+
+    public static DeferredItem ITEM_DISPLAY;
 
     public static DeferredItem TOMATO;
     public static DeferredItem TOMATO_SEEDS;
@@ -60,6 +63,8 @@ public class BMMItems {
 
     public static void initialize(BalmItemRegistrar items) {
         SALT_BLOCK = registerItem(items, "salt_block", properties -> new BlockItem(BMMBlocks.SALT_BLOCK.asBlock(), properties.useBlockDescriptionPrefix()));
+
+        ITEM_DISPLAY = registerItem(items, "item_display", BMMItemDisplayItem::new);
 
         TOMATO = registerItem(items, "tomato", properties -> new Item(properties.food(registerFoodValues(1, 0.3f)).compostable(ContextIntProviders.COMPOSTABLE_MEDIUM)));
         TOMATO_SEEDS = registerItem(items, "tomato_seeds", properties -> new BlockItem(BMMBlocks.TOMATO_CROP.asBlock(), properties.compostable(ContextIntProviders.COMPOSTABLE_LOW).useItemDescriptionPrefix()));

@@ -1,5 +1,5 @@
 [
-  { "version": "26.4", "latestVersion": "5.0.6+26.4", "modLoader": "Fabric • NeoForge", "support": "Active" },
+  { "version": "26.4", "latestVersion": "5.1.0+26.4", "modLoader": "Fabric • NeoForge", "support": "Active" },
   { "version": "26.3", "latestVersion": "5.0.6+26.3", "modLoader": "Fabric • NeoForge", "support": "⚠️ Only critical bug fixes" },
   { "version": "26.2", "latestVersion": "5.0.3+26.2", "modLoader": "Fabric • NeoForge", "support": "⚠️ Only critical bug fixes" },
   { "version": "26.1.2", "latestVersion": "5.0.3+26.1.2", "modLoader": "Fabric • NeoForge", "support": "⚠️ Only critical bug fixes" },
