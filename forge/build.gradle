@@ -35,7 +35,7 @@ publisher {
     setLoaders(project.name)
     setChangelog(rootProject.file('changelog.md').text)
 
-    setArtifact(tasks.jar)
+    setArtifact(tasks.remapJar)
 
     curseDepends {
         required 'balm'
